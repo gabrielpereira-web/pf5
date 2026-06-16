@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+background-image: url(31ce9534da931abd84a5ba0b0902eab3f9fe7b5d.png);
+width: 100%;
+height: 100vh;
+overflow: hidden;
+object-fit: cover;
+background-repeat: no-repeat;
+border: none;
+background-size: cover;
+}
+header{
+display: flex;
+justify-content: space-between;
+}
+header ul{
+text-decoration: none;
+list-style: none;
+display: flex;
+color: rgb(232, 221, 13);
+gap: 40px;
+margin-top: 10px;
+align-items: center;
+}
+header img{
+width: 200px;
+height: 150px;
+margin-left: 50px;
+}
+.nuvem{
+width: 20px;
+height: 30px;
+color: white;
+
+}
+.segunda h1{
+color: #f3c22d;
+font-size: 20px;
+margin-left: 40px;
+margin-top: 20px;
+margin-bottom: 10px;
+}
+
+.input1{
+  margin-left: 40px;
+}
+
+.segunda input{
+background-color: transparent;
+width: 70px;
+height: 10px;
+border-radius: 30px;
+border-color: #f3c22d;
+text-align: center;
+padding: 10px;
+border: none;
+border: 1px solid #f3c22d;
+}
+.prisma{
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 1600px;
+  height: 100vh;
+  z-index: -1;
+  font-size: 300px;
+}
+.secundaria{
+  position: absolute;
+  width: 950px;
+  left: 258px;
+  top: 400px;
+  z-index: -1;
+  height: 500px;
+}
+.tercearia{
+position: absolute;
+width: 1500px;
+margin-top: 300px;
+margin-left: 50px;
+border-color: rgb(12, 240, 240);
+margin-right: 30px;
+}
+
+::placeholder {
+  color: gold;
+  font-style: italic;
+  font-size: 10px;
+}
+.menta{
+  margin-right: 15px;
+  gap: 30px;
+  display: flex;
+  align-items: center;
+}
